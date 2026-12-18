@@ -1,0 +1,274 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B10000000000000000000001 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000001 /* main.m */; };
+		B10000000000000000000002 /* A6XAppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000003 /* A6XAppDelegate.m */; };
+		B10000000000000000000003 /* A6XAnnotationStore.m in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000005 /* A6XAnnotationStore.m */; };
+		B10000000000000000000004 /* A6XDocumentListViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000007 /* A6XDocumentListViewController.m */; };
+		B10000000000000000000005 /* A6XPDFPageView.m in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000009 /* A6XPDFPageView.m */; };
+		B10000000000000000000006 /* A6XAnnotationCanvasView.m in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000B /* A6XAnnotationCanvasView.m */; };
+		B10000000000000000000007 /* A6XDrawingOverlayView.m in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000D /* A6XDrawingOverlayView.m */; };
+		B10000000000000000000008 /* A6XReaderViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000F /* A6XReaderViewController.m */; };
+		B10000000000000000000009 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F10000000000000000000020 /* UIKit.framework */; };
+		B1000000000000000000000A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F10000000000000000000021 /* Foundation.framework */; };
+		B1000000000000000000000B /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F10000000000000000000022 /* CoreGraphics.framework */; };
+		B1000000000000000000000C /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F10000000000000000000023 /* QuartzCore.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F10000000000000000000000 /* A6XReader.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = A6XReader.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F10000000000000000000001 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		F10000000000000000000002 /* A6XAppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = A6XAppDelegate.h; sourceTree = "<group>"; };
+		F10000000000000000000003 /* A6XAppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = A6XAppDelegate.m; sourceTree = "<group>"; };
+		F10000000000000000000004 /* A6XAnnotationStore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = A6XAnnotationStore.h; sourceTree = "<group>"; };
+		F10000000000000000000005 /* A6XAnnotationStore.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = A6XAnnotationStore.m; sourceTree = "<group>"; };
+		F10000000000000000000006 /* A6XDocumentListViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = A6XDocumentListViewController.h; sourceTree = "<group>"; };
+		F10000000000000000000007 /* A6XDocumentListViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = A6XDocumentListViewController.m; sourceTree = "<group>"; };
+		F10000000000000000000008 /* A6XPDFPageView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = A6XPDFPageView.h; sourceTree = "<group>"; };
+		F10000000000000000000009 /* A6XPDFPageView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = A6XPDFPageView.m; sourceTree = "<group>"; };
+		F1000000000000000000000A /* A6XAnnotationCanvasView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = A6XAnnotationCanvasView.h; sourceTree = "<group>"; };
+		F1000000000000000000000B /* A6XAnnotationCanvasView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = A6XAnnotationCanvasView.m; sourceTree = "<group>"; };
+		F1000000000000000000000C /* A6XDrawingOverlayView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = A6XDrawingOverlayView.h; sourceTree = "<group>"; };
+		F1000000000000000000000D /* A6XDrawingOverlayView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = A6XDrawingOverlayView.m; sourceTree = "<group>"; };
+		F1000000000000000000000E /* A6XReaderViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = A6XReaderViewController.h; sourceTree = "<group>"; };
+		F1000000000000000000000F /* A6XReaderViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = A6XReaderViewController.m; sourceTree = "<group>"; };
+		F10000000000000000000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F10000000000000000000020 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		F10000000000000000000021 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		F10000000000000000000022 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		F10000000000000000000023 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D10000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000009 /* UIKit.framework in Frameworks */,
+				B1000000000000000000000A /* Foundation.framework in Frameworks */,
+				B1000000000000000000000B /* CoreGraphics.framework in Frameworks */,
+				B1000000000000000000000C /* QuartzCore.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D10000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D10000000000000000000003 /* A6XReader */,
+				D10000000000000000000005 /* Frameworks */,
+				D10000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D10000000000000000000003 /* A6XReader */ = {
+			isa = PBXGroup;
+			children = (
+				F10000000000000000000001 /* main.m */,
+				F10000000000000000000002 /* A6XAppDelegate.h */,
+				F10000000000000000000003 /* A6XAppDelegate.m */,
+				F10000000000000000000004 /* A6XAnnotationStore.h */,
+				F10000000000000000000005 /* A6XAnnotationStore.m */,
+				F10000000000000000000006 /* A6XDocumentListViewController.h */,
+				F10000000000000000000007 /* A6XDocumentListViewController.m */,
+				F10000000000000000000008 /* A6XPDFPageView.h */,
+				F10000000000000000000009 /* A6XPDFPageView.m */,
+				F1000000000000000000000A /* A6XAnnotationCanvasView.h */,
+				F1000000000000000000000B /* A6XAnnotationCanvasView.m */,
+				F1000000000000000000000C /* A6XDrawingOverlayView.h */,
+				F1000000000000000000000D /* A6XDrawingOverlayView.m */,
+				F1000000000000000000000E /* A6XReaderViewController.h */,
+				F1000000000000000000000F /* A6XReaderViewController.m */,
+				F10000000000000000000010 /* Info.plist */,
+			);
+			path = A6XReader;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F10000000000000000000000 /* A6XReader.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000005 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F10000000000000000000020 /* UIKit.framework */,
+				F10000000000000000000021 /* Foundation.framework */,
+				F10000000000000000000022 /* CoreGraphics.framework */,
+				F10000000000000000000023 /* QuartzCore.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E10000000000000000000001 /* A6XReader */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E10000000000000000000005 /* Build configuration list for PBXNativeTarget "A6XReader" */;
+			buildPhases = (
+				D10000000000000000000006 /* Sources */,
+				D10000000000000000000002 /* Frameworks */,
+				D10000000000000000000007 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = A6XReader;
+			productName = A6XReader;
+			productReference = F10000000000000000000000 /* A6XReader.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E10000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0460;
+				ORGANIZATIONNAME = A6X;
+			};
+			buildConfigurationList = E10000000000000000000003 /* Build configuration list for PBXProject "A6XReader" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = D10000000000000000000001;
+			productRefGroup = D10000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E10000000000000000000001 /* A6XReader */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D10000000000000000000007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D10000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000001 /* main.m in Sources */,
+				B10000000000000000000002 /* A6XAppDelegate.m in Sources */,
+				B10000000000000000000003 /* A6XAnnotationStore.m in Sources */,
+				B10000000000000000000004 /* A6XDocumentListViewController.m in Sources */,
+				B10000000000000000000005 /* A6XPDFPageView.m in Sources */,
+				B10000000000000000000006 /* A6XAnnotationCanvasView.m in Sources */,
+				B10000000000000000000007 /* A6XDrawingOverlayView.m in Sources */,
+				B10000000000000000000008 /* A6XReaderViewController.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		E10000000000000000000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "armv7 armv7s";
+				CLANG_ENABLE_OBJC_ARC = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.3;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+				VALID_ARCHS = "armv7 armv7s";
+			};
+			name = Debug;
+		};
+		E10000000000000000000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "armv7 armv7s";
+				CLANG_ENABLE_OBJC_ARC = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.3;
+				OTHER_CFLAGS = "-DNS_BLOCK_ASSERTIONS=1";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+				VALIDATE_PRODUCT = YES;
+				VALID_ARCHS = "armv7 armv7s";
+			};
+			name = Release;
+		};
+		E10000000000000000000012 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = A6XReader/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.3;
+				PRODUCT_BUNDLE_IDENTIFIER = com.a6x.reader;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 2;
+				WRAPPER_EXTENSION = app;
+			};
+			name = Debug;
+		};
+		E10000000000000000000013 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = A6XReader/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.3;
+				PRODUCT_BUNDLE_IDENTIFIER = com.a6x.reader;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 2;
+				WRAPPER_EXTENSION = app;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E10000000000000000000003 /* Build configuration list for PBXProject "A6XReader" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E10000000000000000000010 /* Debug */,
+				E10000000000000000000011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E10000000000000000000005 /* Build configuration list for PBXNativeTarget "A6XReader" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E10000000000000000000012 /* Debug */,
+				E10000000000000000000013 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E10000000000000000000000 /* Project object */;
+}
